@@ -10,3 +10,6 @@ featured: false   # change to true to always show this project on your home page
 ---
 
 MAE 2210 Final project
+
+
+[View the full footbridge design report here(PDF)]({{ '/assets/MAE2210_AC_analysis.pdf' | relative_url }}) 
